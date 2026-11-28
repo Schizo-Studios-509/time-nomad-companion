@@ -1,0 +1,24 @@
+{
+  "author": {
+    "name": "Mikah Smith"
+  },
+  "description": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.",
+  "name": "time-nomad-companion",
+  "version": "2.2.0",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Research",
+          "Analysis"
+        ],
+        "category": "Other",
+        "developerName": "Mikah Smith",
+        "displayName": "Time Nomad Companion",
+        "longDescription": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.",
+        "shortDescription": "Astrological data extraction and interpretation"
+      }
+    }
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "time-nomad-companion-tools",
+  "version": "0.1.0",
+  "description": "Connect to the existing private Time Nomad Companion API on this computer.",
+  "author": {
+    "name": "Mikah Smith"
+  },
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Time Nomad Companion Tools",
+        "shortDescription": "Private local API tools",
+        "category": "Other",
+        "developerName": "Mikah Smith"
+      }
+    }
+  }
+}

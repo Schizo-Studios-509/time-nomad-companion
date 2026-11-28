@@ -1,0 +1,22 @@
+{
+  "name": "time-nomad-hosted",
+  "version": "0.0.1",
+  "private": true,
+  "scripts": {
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@cloudflare/workers-oauth-provider": "^1.2.4",
+    "@modelcontextprotocol/server": "2.3.1",
+    "agents": "^0.29.0",
+    "hono": "^4.12.27",
+    "octokit": "^5.0.5",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^2.0.0-rc.6",
+    "cf": "1.0.0-rc.2",
+    "vite": "latest"
+  },
+  "type": "module"
+}

@@ -1,1 +1,25 @@
-{"name": "time-nomad-companion", "version": "1.0.0", "description": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.", "skills": "./skills/", "interface": {"displayName": "Time Nomad Companion", "shortDescription": "Astrological data extraction and interpretation", "longDescription": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.", "category": "Other"}}
+{
+  "author": {
+    "name": "Mikah Smith"
+  },
+  "description": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.",
+  "interface": {
+    "capabilities": [
+      "Research",
+      "Analysis"
+    ],
+    "category": "Education & Research",
+    "displayName": "Time Nomad Companion",
+    "longDescription": "Normalize Time Nomad exports, check chart profiles, calculate angular relationships, and use GitHub sign-in to save and retrieve your charts.",
+    "shortDescription": "Organize astrology charts",
+    "websiteURL": "https://github.com/Schizo-Studios-509/time-nomad-companion",
+    "supportURL": "https://github.com/Schizo-Studios-509/time-nomad-companion/issues",
+    "defaultPrompt": [
+      "Which datasets can I import for a natal chart?"
+    ]
+  },
+  "name": "time-nomad-companion",
+  "skills": "./skills/",
+  "version": "2.2.0",
+  "mcpServers": "./.mcp.json"
+}

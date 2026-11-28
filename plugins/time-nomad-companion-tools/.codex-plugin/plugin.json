@@ -1,0 +1,15 @@
+{
+  "name": "time-nomad-companion-tools",
+  "version": "0.1.0",
+  "description": "Connect to the existing private Time Nomad Companion API on this computer.",
+  "author": {
+    "name": "Mikah Smith"
+  },
+  "interface": {
+    "displayName": "Time Nomad Companion Tools",
+    "shortDescription": "Private local API tools",
+    "category": "Other",
+    "developerName": "Mikah Smith"
+  },
+  "mcpServers": "./.mcp.json"
+}

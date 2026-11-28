@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "time-nomad-local": {
+      "command": "./bin/start-time-nomad",
+      "args": [],
+      "cwd": "."
+    }
+  }
+}

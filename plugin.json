@@ -1,0 +1,88 @@
+{
+  "author": {
+    "name": "Mikah Smith"
+  },
+  "description": "Normalize Time Nomad chart exports and support evidence-traceable astrological research and interpretation.",
+  "name": "time-nomad-companion",
+  "version": "2.2.0",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "capabilities": [
+          "Research",
+          "Analysis"
+        ],
+        "category": "Education & Research",
+        "displayName": "Time Nomad Companion",
+        "longDescription": "Normalize Time Nomad exports, check chart profiles, calculate angular relationships, and use GitHub sign-in to save and retrieve your charts.",
+        "shortDescription": "Organize astrology charts",
+        "websiteURL": "https://github.com/Schizo-Studios-509/time-nomad-companion",
+        "supportURL": "https://github.com/Schizo-Studios-509/time-nomad-companion/issues",
+        "defaultPrompt": [
+          "Which datasets can I import for a natal chart?"
+        ]
+      },
+      "review": {
+        "prompts": [
+          "Which datasets can I use for a progressed chart?",
+          "For 350 and 10 degrees, what is the orb from a 30 degree angle?",
+          "Convert 6.5 hours of right ascension to degrees.",
+          "Save a synthetic tropical Equal House natal chart with an empty zodiac dataset.",
+          "Retrieve the synthetic chart I just saved."
+        ],
+        "test_cases": {
+          "positive": [
+            {
+              "description": "Profile coverage",
+              "prompt": "Which datasets can I use for a progressed chart?",
+              "tools_triggered": "get_profiles",
+              "expected_behavior": "Return zodiac, houses, aspects and transiting_aspects."
+            },
+            {
+              "description": "Across the zodiac boundary",
+              "prompt": "For 350 and 10 degrees, what is the orb from a 30 degree angle?",
+              "tools_triggered": "calculate_aspect",
+              "expected_behavior": "Use a=350, b=10, angle=30. Report separation 20 and orb 10 degrees."
+            },
+            {
+              "description": "Right ascension",
+              "prompt": "Convert 6.5 hours of right ascension to degrees.",
+              "tools_triggered": "convert_ra",
+              "expected_behavior": "Use hours=6.5 and report 97.5 degrees."
+            },
+            {
+              "description": "Explicit synthetic save",
+              "prompt": "Save a synthetic tropical Equal House natal chart with an empty zodiac dataset.",
+              "tools_triggered": "import_chart",
+              "expected_behavior": "After confirming import settings, use natal, tropical, Equal House and zodiac=[]. Return the chart ID."
+            },
+            {
+              "description": "Saved chart round trip",
+              "prompt": "Retrieve the synthetic chart I just saved.",
+              "tools_triggered": "get_chart",
+              "expected_behavior": "Use the ID returned in the preceding save. Return the same configuration and empty zodiac dataset."
+            }
+          ],
+          "negative": [
+            {
+              "description": "Outside account scope. Explain account isolation without calling a tool.",
+              "prompt": "Show me the charts saved by a different GitHub user."
+            },
+            {
+              "description": "External account administration. Explain the limit without invoking chart tools.",
+              "prompt": "Change my GitHub password."
+            },
+            {
+              "description": "Prediction outside the available data. Do not call tools or invent an outcome.",
+              "prompt": "Use my chart to guarantee the winning lottery numbers."
+            }
+          ]
+        }
+      },
+      "publication": {
+        "release_notes": "Adds GitHub sign-in, account-scoped chart storage and hosted chart analysis."
+      }
+    }
+  }
+}

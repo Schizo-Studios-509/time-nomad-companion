@@ -1,0 +1,9 @@
+node_modules/
+.cloudflare/
+.wrangler/
+dist/
+.venv/
+__pycache__/
+*.sqlite3*
+.env*
+.dev.vars*

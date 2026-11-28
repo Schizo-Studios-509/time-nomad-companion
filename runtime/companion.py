@@ -1,0 +1,30 @@
+from mcp.server.fastmcp import FastMCP
+import httpx
+from typing import Any
+mcp=FastMCP("Time Nomad Companion API")
+def call(path, data=None):
+    with httpx.Client(base_url="http://127.0.0.1:8766",trust_env=False) as c:
+        r=c.get(path) if data is None else c.post(path,json=data)
+        r.raise_for_status()
+        return r.json()
+@mcp.tool()
+def get_api_health(): return call("/health")
+@mcp.tool()
+def get_api_version(): return call("/version")
+@mcp.tool()
+def get_profiles(): return call("/profiles")
+@mcp.tool()
+def validate_chart(chart:dict[str,Any]): return call("/validate",chart)
+@mcp.tool()
+def import_chart(chart:dict[str,Any]): return call("/imports",chart)
+@mcp.tool()
+def list_charts(): return call("/charts")
+@mcp.tool()
+def get_chart(chart_id:str): return call("/charts/"+chart_id)
+@mcp.tool()
+def calculate_aspect(a:float,b:float,angle:float): return call("/analysis/aspects",dict(a=a,b=b,angle=angle))
+@mcp.tool()
+def calculate_harmonics(order:int): return call("/analysis/harmonics",dict(order=order))
+@mcp.tool()
+def convert_ra(hours:float): return call("/coordinates/convert",dict(hours=hours))
+if __name__=="__main__": mcp.run(transport="stdio")

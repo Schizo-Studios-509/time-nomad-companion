@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "time-nomad-hosted": {
+      "type": "http",
+      "url": "https://schizo-studios-time-nomad.tiny-forest-6d04.workers.dev/mcp"
+    }
+  }
+}

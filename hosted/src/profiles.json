@@ -1,0 +1,72 @@
+{
+  "natal": [
+    "zodiac",
+    "houses",
+    "aspects",
+    "retrograde",
+    "parallels",
+    "stars",
+    "arabic_mansions",
+    "sidereal_mansions",
+    "nakshatra_mansions",
+    "nakshatras",
+    "raw_aspects",
+    "fixed_stars_aspects",
+    "fixed_stars_parallels",
+    "fixed_stars_rise_set",
+    "fixed_stars_catalogue"
+  ],
+  "chart_for_now": [
+    "zodiac",
+    "houses",
+    "aspects",
+    "retrograde",
+    "parallels",
+    "stars",
+    "arabic_mansions",
+    "sidereal_mansions",
+    "nakshatra_mansions",
+    "nakshatras",
+    "raw_aspects",
+    "fixed_stars_aspects",
+    "fixed_stars_parallels",
+    "fixed_stars_rise_set",
+    "fixed_stars_catalogue"
+  ],
+  "transits": [
+    "zodiac",
+    "houses",
+    "aspects",
+    "retrograde",
+    "parallels",
+    "stars",
+    "arabic_mansions",
+    "sidereal_mansions",
+    "nakshatra_mansions",
+    "nakshatras",
+    "raw_aspects",
+    "transiting_aspects"
+  ],
+  "progressed": [
+    "zodiac",
+    "houses",
+    "aspects",
+    "transiting_aspects"
+  ],
+  "synastry": [
+    "zodiac_A",
+    "zodiac_B",
+    "houses",
+    "aspects"
+  ],
+  "synastry_composite": [
+    "zodiac",
+    "houses",
+    "aspects",
+    "parallels",
+    "stars",
+    "aspects_list",
+    "transiting_aspects",
+    "raw_transits"
+  ]
+}
